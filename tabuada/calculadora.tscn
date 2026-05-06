@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://bxuyff2wgr5ag"]
+
+[ext_resource type="Script" uid="uid://oaifpt1neucm" path="res://calculadora.gd" id="1_5y10g"]
+
+[node name="Calculadora" type="Control" unique_id=1239119803]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5y10g")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1526647071]
+layout_mode = 1
+offset_right = 64.0
+offset_bottom = 140.0
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer" unique_id=205018955]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/PanelContainer" unique_id=1794881942]
+layout_mode = 2
+
+[node name="expressao_label" type="Label" parent="VBoxContainer/PanelContainer/VBoxContainer" unique_id=973193004]
+layout_mode = 2
+
+[node name="resultado_label" type="Label" parent="VBoxContainer/PanelContainer/VBoxContainer" unique_id=1439921185]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "0"
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer" unique_id=493296678]
+layout_mode = 2
+size_flags_vertical = 3
+columns = 4
+
+[node name="Button" type="Button" parent="VBoxContainer/GridContainer" unique_id=121701011 groups=["botoes"]]
+layout_mode = 2
+text = "C"
+
+[node name="Button2" type="Button" parent="VBoxContainer/GridContainer" unique_id=1009769024 groups=["botoes"]]
+layout_mode = 2
+text = "9"
+
+[node name="Button3" type="Button" parent="VBoxContainer/GridContainer" unique_id=1391208792 groups=["botoes"]]
+layout_mode = 2
+text = "8"
+
+[node name="Button4" type="Button" parent="VBoxContainer/GridContainer" unique_id=1127533847 groups=["botoes"]]
+layout_mode = 2
+text = "7"
+
+[node name="Button5" type="Button" parent="VBoxContainer/GridContainer" unique_id=1272490479 groups=["botoes"]]
+layout_mode = 2
+text = "6"
+
+[node name="Button6" type="Button" parent="VBoxContainer/GridContainer" unique_id=1783553838 groups=["botoes"]]
+layout_mode = 2
+text = "5"
+
+[node name="Button7" type="Button" parent="VBoxContainer/GridContainer" unique_id=818227112 groups=["botoes"]]
+layout_mode = 2
+text = "4"
+
+[node name="Button8" type="Button" parent="VBoxContainer/GridContainer" unique_id=173209440 groups=["botoes"]]
+layout_mode = 2
+text = "3"
+
+[node name="Button9" type="Button" parent="VBoxContainer/GridContainer" unique_id=2021167345 groups=["botoes"]]
+layout_mode = 2
+text = "2"
+
+[node name="Button10" type="Button" parent="VBoxContainer/GridContainer" unique_id=942423172 groups=["botoes"]]
+layout_mode = 2
+text = "1"
+
+[node name="Button11" type="Button" parent="VBoxContainer/GridContainer" unique_id=1829054258 groups=["botoes"]]
+layout_mode = 2
+text = "0"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=445583136]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1288059429 groups=["botoes"]]
+layout_mode = 2
+text = "+"
+
+[node name="Button2" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=323010592 groups=["botoes"]]
+layout_mode = 2
+text = "−"
+
+[node name="Button3" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1934197274 groups=["botoes"]]
+layout_mode = 2
+text = "×"
+
+[node name="Button4" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1944316123 groups=["botoes"]]
+layout_mode = 2
+text = "÷"
+
+[node name="Button5" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1240504735 groups=["botoes"]]
+layout_mode = 2
+text = "="
